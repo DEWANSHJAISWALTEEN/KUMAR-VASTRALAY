@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Kumar Vastralay</title>
+<meta name="description" content="Visit Kumar Vastralay in Nai Bazaar, Buxar, Bihar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&family=Noto+Serif+Devanagari:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b1630; --navy2:#12214a; --gold:#d4a94f; --gold2:#f0d28a;
+  --maroon:#6e1423; --ivory:#f6efe0; --muted:#b9b3a3;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--ivory);font-family:'Jost',system-ui,sans-serif;line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+
+/* Holiday notice: delete the "hidden" word on the div to show it */
+.notice{background:var(--maroon);color:var(--gold2);text-align:center;padding:.6rem 1rem;font-weight:500}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 6vw;border-bottom:1px solid rgba(212,169,79,.3)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--gold);text-decoration:none}
+nav a{margin-left:1.5rem;text-decoration:none;color:var(--ivory)}
+nav a:hover{color:var(--gold2)}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;min-height:78vh;align-items:center}
+.hero-text{padding:4rem 6vw}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);color:var(--gold)}
+.hero p{max-width:34ch;margin:1.4rem 0 2rem;font-size:1.2rem;color:var(--ivory)}
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:2px;text-decoration:none;font-weight:500;margin:0 .8rem .8rem 0}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.gold:hover{background:var(--gold2)}
+.btn.line{border:1.5px solid var(--gold);color:var(--gold2)}
+.btn.line:hover{background:rgba(212,169,79,.15)}
+
+/* Saree pleats: the one bold element */
+.drape{height:100%;min-height:78vh;position:relative;
+  background:
+   linear-gradient(90deg,rgba(11,22,48,.55),transparent 35%),
+   repeating-linear-gradient(90deg,#7d1829 0 26px,#5a0f1d 26px 46px,#8e2033 46px 70px);
+  border-left:10px solid var(--gold)}
+.drape::after{content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(0deg,transparent 0 64px,rgba(240,210,138,.9) 64px 68px,transparent 68px 72px,rgba(240,210,138,.45) 72px 74px);
+  mask-image:linear-gradient(180deg,transparent 55%,#000 55%);-webkit-mask-image:linear-gradient(180deg,transparent 55%,#000 55%)}
+
+section{padding:5rem 6vw}
+section h2{font-size:clamp(2.2rem,4vw,3.2rem);color:var(--gold);margin-bottom:.6rem}
+.lead{color:var(--muted);max-width:52ch;margin-bottom:2.5rem}
+
+.collection{background:var(--navy2)}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.item{border:1px solid rgba(212,169,79,.35);background:var(--navy);padding:0 0 1.2rem}
+.item .swatch{height:150px;display:flex;align-items:flex-end;padding:.6rem .9rem;color:rgba(246,239,224,.75);font-size:.85rem}
+.item h3{font-size:1.5rem;color:var(--gold2);padding:1rem 1rem .2rem}
+.item p{padding:0 1rem;color:var(--muted);font-size:.97rem}
+.s1{background:linear-gradient(135deg,#7d1829,#d4a94f)}
+.s2{background:linear-gradient(135deg,#8e2033,#f0d28a)}
+.s3{background:linear-gradient(135deg,#3b2a57,#c98aa0)}
+.s4{background:linear-gradient(135deg,#1c2f5e,#8fa2c9)}
+.s5{background:linear-gradient(135deg,#2b4a3a,#d4a94f)}
+.s6{background:linear-gradient(135deg,#12214a,#d4a94f)}
+.s7{background:linear-gradient(135deg,#4a4a52,#b9b3a3)}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.about p{max-width:52ch;margin-bottom:1rem}
+.photo{border:1px solid var(--gold);min-height:280px;display:flex;align-items:center;justify-content:center;color:var(--muted);text-align:center;padding:1rem;
+  background:repeating-linear-gradient(45deg,rgba(212,169,79,.08) 0 12px,transparent 12px 24px)}
+
+.visit{background:var(--maroon)}
+.visit h2{color:var(--gold2)}
+.visit dl{display:grid;grid-template-columns:max-content 1fr;gap:.8rem 2rem;margin:1.5rem 0 2rem}
+.visit dt{color:var(--gold2);font-weight:500}
+
+footer{text-align:center;padding:2rem 6vw;color:var(--muted);font-size:.9rem;border-top:1px solid rgba(212,169,79,.3)}
+
+
+/* Heritage details and Hindi tagline */
+.heritage{display:inline-flex;align-items:center;gap:.55rem;border:1px solid rgba(212,169,79,.6);
+  padding:.45rem .8rem;margin:0 0 1.35rem;color:var(--gold2);letter-spacing:.08em;
+  text-transform:uppercase;font-size:.78rem;font-weight:500}
+.heritage::before,.heritage::after{content:"✦";color:var(--gold);font-size:.7rem}
+.hero .tagline{font-family:'Noto Serif Devanagari',serif;font-size:clamp(1.35rem,2.3vw,2rem);
+  line-height:1.55;color:var(--gold2);max-width:24ch;margin:.3rem 0 1rem}
+.hero .intro{max-width:34ch;margin:.7rem 0 1.7rem;font-size:1.08rem;color:var(--ivory)}
+.trust-strip{display:flex;justify-content:center;gap:1rem 2.5rem;flex-wrap:wrap;padding:1.2rem 6vw;
+  background:#091126;border-top:1px solid rgba(212,169,79,.22);border-bottom:1px solid rgba(212,169,79,.22);
+  color:var(--gold2);text-align:center;font-size:.95rem}
+.trust-strip span{display:inline-flex;align-items:center;gap:.55rem}
+.trust-strip strong{color:var(--gold);font-size:1.08rem}
+.section-kicker{color:var(--gold2);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;margin-bottom:.7rem}
+.item{transition:transform .25s ease,border-color .25s ease}
+.item:hover{transform:translateY(-4px);border-color:var(--gold)}
+.item .swatch{position:relative;overflow:hidden}
+.item .swatch::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.08),transparent 55%);pointer-events:none}
+.photo{border-radius:2px}
+footer strong{color:var(--gold2)}
+@media (max-width:800px){
+  .hero-text{padding:3rem 7vw}
+  .hero{min-height:auto}
+  .drape{min-height:230px}
+  nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.35rem}
+  nav a{margin:0 .55rem}
+  .trust-strip{gap:.7rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){.item{transition:none}.item:hover{transform:none}}
+
+@media (max-width:800px){
+  .hero,.about{grid-template-columns:1fr}
+  .drape{min-height:200px;border-left:0;border-top:10px solid var(--gold)}
+  nav a{margin-left:1rem}
+  header{flex-direction:column;gap:.5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.page-hero{padding:5rem 6vw 4rem;background:linear-gradient(135deg,var(--navy2),var(--navy));border-bottom:1px solid rgba(212,169,79,.25)}
+.page-hero h1{font-size:clamp(2.8rem,6vw,4.7rem);color:var(--gold);max-width:900px}
+.page-hero p{color:var(--muted);font-size:1.15rem;max-width:62ch;margin-top:1rem}
+.content-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.info-card{border:1px solid rgba(212,169,79,.35);padding:1.6rem;background:rgba(18,33,74,.65)}
+.info-card h3{font-size:1.7rem;color:var(--gold2);margin-bottom:.5rem}
+.info-card p{color:var(--muted)}
+.kicker{color:var(--gold2);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;font-weight:500;margin-bottom:1rem}
+.callout{border-left:4px solid var(--gold);padding:1.3rem 1.5rem;background:rgba(212,169,79,.08);max-width:800px}
+footer{padding:2rem 6vw;border-top:1px solid rgba(212,169,79,.25);color:var(--muted);display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap}
+footer a{color:var(--gold2);text-decoration:none}
+nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+nav a{margin-left:0}
+@media(max-width:700px){header{align-items:flex-start;gap:1rem;flex-direction:column}nav{gap:.9rem}.hero{grid-template-columns:1fr}.drape{min-height:260px;order:-1;border-left:0;border-bottom:8px solid var(--gold)}.hero-text{padding:3rem 6vw}.hero h1{font-size:3.4rem}section{padding:3.5rem 6vw}}
+
+/* Product category photo spaces */
+.category-photo{
+  width:100%;
+  aspect-ratio: 4 / 3;
+  display:block;
+  object-fit:cover;
+  background:linear-gradient(135deg,rgba(212,169,79,.18),rgba(110,20,35,.35));
+  border-bottom:1px solid rgba(212,169,79,.35);
+}
+.photo-placeholder{
+  min-height:190px;
+  aspect-ratio:4 / 3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:1rem;
+  color:var(--gold2);
+  background:linear-gradient(135deg,rgba(212,169,79,.12),rgba(110,20,35,.3));
+  border-bottom:1px solid rgba(212,169,79,.35);
+  letter-spacing:.04em;
+}
+.info-card{overflow:hidden;padding:0 0 1.5rem}
+.info-card h3,.info-card p{margin-left:1.4rem;margin-right:1.4rem}
+.info-card h3{margin-top:1.25rem}
+.contact-information{overflow:hidden;padding:0 0 1.5rem}
+.contact-information h4{margin-left:2rem}
+.contact-information p{margin-left:4rem}
+.contact-information h4,.contact information p {margin-top:5rem}
+</style>
+</head>
+<body>
+<div class="notice">परंपरा का विश्वास,हर कपड़े के साथ।</div>
+
+<header>
+  <a class="logo" href="index.html">Kumar Vastralay</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="products.html">Our Products</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+<main>
+  <section class="page-hero">
+    <div class="kicker">Visit our store</div>
+    <h1>We look forward to seeing you.</h1>
+    <p>Visit Kumar Vastralay to explore available products and seasonal stock in person.</p>
+  </section>
+  <section>
+    <div class="content-grid">
+      <article class="info-card"><h3>Store</h3><p><strong>Kumar Vastralay</strong></p><p>Nai Bazaar, Buxar, Bihar, India</p></article>
+      <article class="info-card"><h3>What to ask about</h3><p>Ask in store about current saree and fabric options, dhoti, gamcha, winter blankets, and summer mosquito nets.</p></article>
+    </div>
+<div class="contact-info">
+    <article class="contact-information"><h4><strong>contact:</strong></h4><p class="lead" style="colour:white,font family:new sans;"><strong>phone number: 7277750735</strong></p></article>
+</div>
+  </section>
+</main>
+
+
+<footer>
+  <span>Kumar Vastralay · Nai Bazaar, Buxar</span>
+  <span>40 Years of Trust</span>
+</footer>
+
+</body>
+</html>
